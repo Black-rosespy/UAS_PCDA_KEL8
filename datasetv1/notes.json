@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "kaca"
+    },
+    {
+      "id": 1,
+      "name": "kertas"
+    },
+    {
+      "id": 2,
+      "name": "logam"
+    },
+    {
+      "id": 3,
+      "name": "organik"
+    },
+    {
+      "id": 4,
+      "name": "plastik"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
